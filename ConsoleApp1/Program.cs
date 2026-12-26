@@ -27,6 +27,10 @@ catch
 {
     Console.WriteLine("Ba modir tamas begir");
 }
+finally
+{
+    Console.WriteLine("Damet garm 💕");
+}
 Console.WriteLine("Khodahafez  🫥😂");
 
 
